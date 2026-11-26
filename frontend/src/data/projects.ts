@@ -553,7 +553,7 @@ export const PROJECTS: Project[] = [
     repoUrl: 'https://github.com/jpwilson/OFS_Sept25',
     liveUrl: 'https://ourfamilysocials.com',
     icon: 'internet',
-    createdAt: '2026-11-18',
+    createdAt: '2026-11-25',
     featured: false,
   },
   {
@@ -567,7 +567,7 @@ export const PROJECTS: Project[] = [
     repoUrl: 'https://github.com/jpwilson/eeveecars',
     liveUrl: 'https://www.evlineup.org',
     icon: 'internet',
-    createdAt: '2026-11-13',
+    createdAt: '2026-11-25',
     featured: false,
   },
   {
