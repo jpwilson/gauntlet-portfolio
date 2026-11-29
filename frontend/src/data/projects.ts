@@ -553,7 +553,7 @@ export const PROJECTS: Project[] = [
     repoUrl: 'https://github.com/jpwilson/OFS_Sept25',
     liveUrl: 'https://ourfamilysocials.com',
     icon: 'internet',
-    createdAt: '2026-11-28',
+    createdAt: '2026-11-29',
     featured: false,
   },
   {
