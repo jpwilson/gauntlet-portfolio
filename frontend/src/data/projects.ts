@@ -581,7 +581,7 @@ export const PROJECTS: Project[] = [
     repoUrl: 'https://github.com/jpwilson/NewsPlatformFTW',
     liveUrl: 'https://newsplatform.org',
     icon: 'internet',
-    createdAt: '2026-12-31',
+    createdAt: '2027-01-01',
     featured: false,
   },
 ];
